@@ -1,20 +1,26 @@
-Medical Appointment No-Show Prediction & Demand Forecasting
-Project Objective
+# Medical Appointment No-Show Prediction & Demand Forecasting
+
+## Project Objective
 
 This project aims to improve healthcare operations by developing machine learning models for:
 
-Predicting patient no-shows before scheduled appointments.
-Forecasting overall daily appointment demand.
-Forecasting specialty-wise appointment demand.
-Supporting staffing, scheduling, and resource allocation through an interactive Streamlit application.
-Project Structure
+- Predicting patient no-shows before scheduled appointments.
+- Forecasting overall daily appointment demand.
+- Forecasting specialty-wise appointment demand.
+- Supporting staffing, scheduling, and resource allocation through an interactive Streamlit application.
+
+---
+
+## Project Structure
+
+```text
 Medical_Appointment_NoShow_Prediction_DemandForecasting/
 │
 ├── Data
 │   ├── Medical_appointment_data.csv
 │   ├── Medical_appointment_data_cleaned.pkl
 │   ├── Medical_appointment_data_encoded.pkl
-│   
+│   └── daily_volume_history.pkl
 │
 ├── Notebooks
 │   ├── cleaning.ipynb
@@ -47,36 +53,53 @@ Medical_Appointment_NoShow_Prediction_DemandForecasting/
 │
 └── Documentation
     └── Medical_Appointment_summary.docx
-Technologies Used
-Python
-Pandas
-NumPy
-Scikit-learn
-XGBoost
-LightGBM
-Matplotlib
-Plotly
-Streamlit
-Joblib
-Models Used
-No-Show Prediction
-Logistic Regression
-Decision Tree
-Random Forest
-Gradient Boosting
-XGBoost
-LightGBM
+```
 
-Final Model: XGBoost
+---
 
-Demand Forecasting
-Random Forest Regressor
-Gradient Boosting Regressor
+## Technologies Used
 
-Final Models:
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- XGBoost
+- LightGBM
+- Matplotlib
+- Plotly
+- Streamlit
+- Joblib
 
-Overall Demand: Random Forest
-Specialty-wise Demand: Random Forest / Gradient Boosting (based on specialty)
-How to Run
+---
+
+## Models Used
+
+### No-Show Prediction
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- Gradient Boosting
+- XGBoost
+- LightGBM
+
+**Final Model:** XGBoost
+
+### Demand Forecasting
+
+- Random Forest Regressor
+- Gradient Boosting Regressor
+
+**Final Models:**
+
+- **Overall Demand:** Random Forest
+- **Specialty-wise Demand:** Random Forest / Gradient Boosting (based on specialty)
+
+---
+
+## How to Run
+
+```bash
 pip install -r requirements.txt
 streamlit run home.py
+```
