@@ -1,0 +1,11 @@
+Feature,Importance
+specialty_psychotherapy_lag_7,0.36841193034705794
+average_rain,0.26171853952121166
+specialty_psychotherapy_lag_1,0.168569226647853
+average_temp,0.09167616186958247
+month,0.042688452992805395
+specialty_psychotherapy_lag_30,0.040944927208326515
+weekday,0.02501643568169005
+year,0.0009743257314729843
+rainy_day_before,0.0
+storm_day_before,0.0

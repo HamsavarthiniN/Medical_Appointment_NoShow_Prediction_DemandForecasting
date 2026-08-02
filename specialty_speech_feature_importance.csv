@@ -1,0 +1,11 @@
+Feature,Importance
+specialty_speech_lag_7,0.30460302305910153
+average_rain,0.30379810994494044
+specialty_speech_lag_1,0.16630449043848708
+average_temp,0.09752242479725975
+specialty_speech_lag_30,0.05821980154530277
+weekday,0.036253266228323484
+month,0.032236865255503795
+year,0.0010620187310811534
+rainy_day_before,0.0
+storm_day_before,0.0

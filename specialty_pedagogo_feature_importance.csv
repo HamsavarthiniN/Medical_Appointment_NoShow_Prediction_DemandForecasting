@@ -1,0 +1,11 @@
+Feature,Importance
+average_rain,0.3466052398798971
+specialty_pedagogo_lag_7,0.24731985102754472
+average_temp,0.14938538333413084
+specialty_pedagogo_lag_1,0.10074583175252264
+month,0.06018802987674499
+specialty_pedagogo_lag_30,0.05278815294626445
+weekday,0.04099157788124602
+year,0.0019759333016492134
+rainy_day_before,0.0
+storm_day_before,0.0

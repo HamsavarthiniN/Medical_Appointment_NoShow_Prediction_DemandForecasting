@@ -1,0 +1,11 @@
+Feature,Importance
+specialty_physiotherapy_lag_7,0.3485857244077402
+average_rain,0.29025642677371516
+specialty_physiotherapy_lag_1,0.15879209945399644
+average_temp,0.10411442182977589
+specialty_physiotherapy_lag_30,0.04477600153960543
+weekday,0.027298833310171983
+month,0.02535526823719357
+year,0.0008212244478012708
+rainy_day_before,0.0
+storm_day_before,0.0

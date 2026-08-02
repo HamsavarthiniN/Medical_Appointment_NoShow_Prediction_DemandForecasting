@@ -1,0 +1,11 @@
+Feature,Importance
+average_rain,0.33226515575970506
+average_temp,0.2131566732904999
+specialty_enf_lag_7,0.19383838433378273
+specialty_enf_lag_1,0.13064120576127664
+month,0.054704058311838534
+weekday,0.04009428528220848
+specialty_enf_lag_30,0.0336977812296059
+year,0.0016024560310828582
+rainy_day_before,0.0
+storm_day_before,0.0
